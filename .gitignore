@@ -1,0 +1,10 @@
+.pio
+.pioenvs
+.piolibdeps
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.bin
+*.elf
+*.hex
